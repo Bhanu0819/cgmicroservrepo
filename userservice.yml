@@ -1,0 +1,16 @@
+server:
+  port: 7077
+spring:
+  datasource:
+    url: 'jdbc.mysql://localhost:3306/userservicedb'
+    username: root
+    password: Bhanu123@
+jpa: null
+hibernat: null
+ddl-auto: update
+show-sql: true
+management:
+  endpoints: null
+web:
+  exposure: null
+include: '*'
